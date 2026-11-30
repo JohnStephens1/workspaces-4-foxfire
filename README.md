@@ -17,6 +17,20 @@ Change that closing the last tab automatically closes the window
 - set it to `false`, by double clicking `true`
 
 
+## Development
+
+This project is written in TypeScript. The JavaScript files required by Firefox are generated during the build process and are not committed to the repository.
+
+To build the extension:
+
+```bash
+npm install
+npm run build
+```
+
+After building, load the generated extension directory in Firefox via `about:debugging` → This Firefox → Load Temporary Add-on.
+
+
 ## Other Notes
 
 Absolutely no data is collected, hence neither shared nor sold.
