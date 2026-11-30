@@ -31,6 +31,39 @@ npm run build
 After building, load the generated extension directory in Firefox via `about:debugging` → This Firefox → Load Temporary Add-on.
 
 
+## Development Commands
+
+The following commands are available for development and maintenance of the extension. Run them using `npm run <command>`:
+
+| Command | Description |
+| --- | --- |
+| `npm run build` | Compiles the TypeScript files into JavaScript. |
+| `npm run watch` | Watches for file changes and automatically recompiles the project. |
+| `npm run typecheck` | Checks TypeScript types without generating any output files. |
+| `npm run firefox` | Launches the extension in Firefox using `web-ext` for local testing. |
+| `npm run check` | Runs Biome to check the code for formatting and linting issues. |
+| `npm run check:fix` | Runs Biome and automatically fixes formatting and linting issues where possible. |
+
+### Examples
+
+```bash
+# Build the extension
+npm run build
+
+# Start development mode
+npm run watch
+
+# Run the extension in Firefox
+npm run firefox
+
+# Check code quality
+npm run check
+
+# Automatically fix issues
+npm run check:fix
+```
+
+
 ## Other Notes
 
 Absolutely no data is collected, hence neither shared nor sold.
