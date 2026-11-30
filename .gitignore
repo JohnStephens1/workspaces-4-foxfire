@@ -15,3 +15,5 @@ background_old.dontreadme
 
 node_modules/
 .vscode/
+
+*.zip
