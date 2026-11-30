@@ -14,9 +14,9 @@ Available on the [**official Firefox Add-ons Store**](https://addons.mozilla.org
 ## Recommendation
 
 Change that closing the last tab automatically closes the window
-- in the search bar, enter `about:config`
-- there, search for `browser.tabs.closeWindowWithLastTab`
-- set it to `false`, by double clicking `true`
+1. In the search bar, enter `about:config`
+2. There, search for `browser.tabs.closeWindowWithLastTab`
+3. Set it to `false`, by double-clicking `true`
 
 
 ## Development
