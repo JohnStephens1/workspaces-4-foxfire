@@ -3,13 +3,9 @@
     "name": "Workspaces 4 Foxfire",
     "version": "1.2.4",
     "description": "Functional workspaces in Firefox, can you believe it",
-    "permissions": [
-        "tabs",
-        "tabHide",
-        "storage"
-    ],
+    "permissions": ["tabs", "tabHide", "storage"],
     "background": {
-        "scripts": ["background.js"]
+        "scripts": ["dist/background.js"]
     },
     "commands": {
         "1": {
@@ -83,7 +79,7 @@
         "96": "icons/le_face_96.png"
     },
     "browser_action": {
-      "default_icon": "icons/le_face_48.png",
-      "default_title": "workspaces-4-foxfire"
+        "default_icon": "icons/le_face_48.png",
+        "default_title": "workspaces-4-foxfire"
     }
 }
