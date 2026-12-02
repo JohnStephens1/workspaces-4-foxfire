@@ -4,6 +4,8 @@ Features workspaces for Firefox similar to Opera's, accessed via keyboard shortc
 
 Available on the [**official Firefox Add-ons Store**](https://addons.mozilla.org/firefox/addon/workspaces-4-foxfire/)! Install it directly in your browser with one click - no manual downloads, building from source, or setup required.
 
+https://github.com/user-attachments/assets/e24379cb-e1b0-45fe-9c26-10c2f0827894
+
 
 ## Operation
 
