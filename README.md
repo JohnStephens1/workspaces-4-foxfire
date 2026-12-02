@@ -7,6 +7,19 @@ Available on the [**official Firefox Add-ons Store**](https://addons.mozilla.org
 https://github.com/user-attachments/assets/e24379cb-e1b0-45fe-9c26-10c2f0827894
 
 
+## Why?
+
+Instead of shoving 50 tabs in one window.<br>
+Or constantly having 5 different browser windows open.
+
+This extension allows you to keep one primary window, switching between workspaces as needed.
+
+Each workspace displays and keeps track of its own tabs.<br>
+Like a different window, but managed and accessed from the same one.
+
+This allows semantic grouping of tabs in one window, with fast navigation and without visual clutter.
+
+
 ## Operation
 
 - `alt + 1-9` - change current workspace
